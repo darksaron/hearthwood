@@ -1,15 +1,15 @@
 {
- "version": "1.5.0",
- "size": 49284466,
- "sha256": "c2d698020d76297dc6325a97e7111da643f345e971419668637da9e633226801",
- "exe_size": 114468368,
- "exe_sha256": "ee52ff09e2d6c2c6a88e5f260a52e5239671bc74182aa0978e2402648666295c",
+ "version": "1.6.0",
+ "size": 49362750,
+ "sha256": "0cf11b1ea99e42694d273e2009064583e56667742ba01bb73189c0ef0d83c471",
+ "exe_size": 114548944,
+ "exe_sha256": "b05cf5d89f5afd33b0187b8017a135f5173e3865828c58c945dbb487510b1a19",
  "news": [
-  "Clicks work the way they do in Minecraft: hold left to take something down, right click uses what's in your hand or what you look at",
-  "Animals: the same right click pets, brushes with the brush, feeds with a treat and names with the new name tag",
-  "A short right click on your companion says stay or come along, on your horse it lets you ride. Shift gets you off",
-  "Doors, the bell and the board open whatever you're holding, and Shift + right click places a block right at them",
-  "Ctrl runs",
-  "When you pick a tool, the screen says what it does"
+  "Villagers can be talked to: click one and ask how they are, what they think of your village, or who they like.",
+  "Every villager has a story that goes on over several visits. A speech bubble over their head means there's something to hear.",
+  "What they ask for belongs to their story, and each trade's story ends with a keepsake for your place. There are 12.",
+  "Villagers make friends among themselves, stop to chat, and ask you to carry word.",
+  "The journal keeps the stories, the hearts and who is friends with whom.",
+  "Playing together: you share the friendships and the stories."
  ]
 }
