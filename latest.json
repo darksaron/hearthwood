@@ -1,11 +1,11 @@
 {
- "version": "1.0.0",
- "size": 49199769,
- "sha256": "6ee926c9a01cf6ab66a4655af8f3f44315f8a73df006feb409e618d8eeab73d5",
- "exe_size": 114381824,
- "exe_sha256": "0a0d4d4d6a1927ebf7527176b5ba1eef7c680cc685485c551dfab1b318ab3da6",
+ "version": "1.1.0",
+ "size": 49202749,
+ "sha256": "0edf0b14f782772370f13f19ce89dd81aea562ce550b3cfe916eb85380305ee5",
+ "exe_size": 114384832,
+ "exe_sha256": "4e062e055842a4f3bfaccaad311fee878b706633501696dcbcb2bca6e4a76b31",
  "news": [
-  "The game now updates itself. This was the last zip you need.",
-  "If your two PCs have different versions, the game tells you which one needs the update."
+  "Taking a block down now needs a held button: about 1 second for earth and glass, 1.5 for wood, 2 for stone. Let go early and the block stays whole.",
+  "A ring around the crosshair and cracks in the block show how far you are. Flowers and grass still come off at once."
  ]
 }
