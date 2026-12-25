@@ -1,0 +1,11 @@
+{
+ "version": "1.0.0",
+ "size": 49199769,
+ "sha256": "6ee926c9a01cf6ab66a4655af8f3f44315f8a73df006feb409e618d8eeab73d5",
+ "exe_size": 114381824,
+ "exe_sha256": "0a0d4d4d6a1927ebf7527176b5ba1eef7c680cc685485c551dfab1b318ab3da6",
+ "news": [
+  "The game now updates itself. This was the last zip you need.",
+  "If your two PCs have different versions, the game tells you which one needs the update."
+ ]
+}
