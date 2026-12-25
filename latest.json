@@ -1,11 +1,15 @@
 {
- "version": "1.0.0",
- "size": 49199769,
- "sha256": "6ee926c9a01cf6ab66a4655af8f3f44315f8a73df006feb409e618d8eeab73d5",
- "exe_size": 114381824,
- "exe_sha256": "0a0d4d4d6a1927ebf7527176b5ba1eef7c680cc685485c551dfab1b318ab3da6",
+ "version": "1.3.0",
+ "size": 49241867,
+ "sha256": "f98bfe9127e0ae0c6115c47ff149d026fad4c69acc51d0e2bc32a9ec08474110",
+ "exe_size": 114424320,
+ "exe_sha256": "cd1b9a5ffe70292f0f6084017d190cbaefef9dad3cdf2cd0ad0cc43ec82a175c",
  "news": [
-  "The game now updates itself. This was the last zip you need.",
-  "If your two PCs have different versions, the game tells you which one needs the update."
+  "Hearts mean something now: with all five, a dog, cat or fox becomes your companion. It comes along for as long as you like, and R tells it to stay or to come.",
+  "Pet baskets for them to sleep in, and names of your own (hold R).",
+  "A horse with five hearts lets you ride. Other animal friends bring small gifts, such as wool, eggs or milk.",
+  "First steps at the top right show how to gather, build and bring in villagers. K puts them away.",
+  "Taking a block down needs a held button, and trees topple over when they are cut.",
+  "The ferry bell and the project board can't be broken any more, and lost ones come back."
  ]
 }
