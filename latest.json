@@ -1,15 +1,13 @@
 {
- "version": "1.6.0",
- "size": 49362750,
- "sha256": "0cf11b1ea99e42694d273e2009064583e56667742ba01bb73189c0ef0d83c471",
- "exe_size": 114548944,
- "exe_sha256": "b05cf5d89f5afd33b0187b8017a135f5173e3865828c58c945dbb487510b1a19",
+ "version": "1.7.0",
+ "size": 49427082,
+ "sha256": "02d57c46224b581b266c2869bea4fd1053325c0823e13b2182006130f8508fc6",
+ "exe_size": 114614848,
+ "exe_sha256": "778fd9665bd78bd7dc3cad6145ace523b59a626999307f5d58f5ea740ab01863",
  "news": [
-  "Villagers can be talked to: click one and ask how they are, what they think of your village, or who they like.",
-  "Every villager has a story that goes on over several visits. A speech bubble over their head means there's something to hear.",
-  "What they ask for belongs to their story, and each trade's story ends with a keepsake for your place. There are 12.",
-  "Villagers make friends among themselves, stop to chat, and ask you to carry word.",
-  "The journal keeps the stories, the hearts and who is friends with whom.",
-  "Playing together: you share the friendships and the stories."
+  "Buildings with a job: a bakery that bakes, a tea house with guests from far away, a workshop, a weaving room and a library. Each one opens up the next",
+  "Fourteen new things to make, from a bird house to starry cloth",
+  "Build them your own way: a small list shows what a room still needs",
+  "The next boat brings whoever your new building needs"
  ]
 }
