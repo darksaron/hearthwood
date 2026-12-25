@@ -1,13 +1,13 @@
 {
- "version": "1.7.0",
- "size": 49427082,
- "sha256": "02d57c46224b581b266c2869bea4fd1053325c0823e13b2182006130f8508fc6",
- "exe_size": 114614848,
- "exe_sha256": "778fd9665bd78bd7dc3cad6145ace523b59a626999307f5d58f5ea740ab01863",
+ "version": "1.8.0",
+ "size": 49572841,
+ "sha256": "b7cfa558a8c5bc832d43e45dbbc8d1b49404c7816c0d90091d2a4ab6860f6eb6",
+ "exe_size": 114773936,
+ "exe_sha256": "3a541abcab155d95e3e471811ea1cc1b80c7daf31df0bb9a7e0d20d3a83e5044",
  "news": [
-  "Buildings with a job: a bakery that bakes, a tea house with guests from far away, a workshop, a weaving room and a library. Each one opens up the next",
-  "Fourteen new things to make, from a bird house to starry cloth",
-  "Build them your own way: a small list shows what a room still needs",
-  "The next boat brings whoever your new building needs"
+  "The island has a secret: the ruins, the watchtower, the arches, the grotto and the temple belong to one old story, and you can find out how it ends",
+  "It starts with a story stone near the place where you arrive. Older islands have it too",
+  "Solve it in any order and at your own pace, alone or together. The stones have hints if you're stuck",
+  "New blocks and a lamp that shows the way, left behind by the old places"
  ]
 }
