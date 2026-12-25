@@ -1,15 +1,15 @@
 {
- "version": "1.4.0",
- "size": 49282032,
- "sha256": "2fed42406a5d4ef22790595374ba5310102dfa2e1a121e6322f003e01591c778",
- "exe_size": 114465904,
- "exe_sha256": "629f6313a6d4a4069caf49a867a3458aa9f7122ac3fc429fe9668db1434e93b2",
+ "version": "1.5.0",
+ "size": 49284466,
+ "sha256": "c2d698020d76297dc6325a97e7111da643f345e971419668637da9e633226801",
+ "exe_size": 114468368,
+ "exe_sha256": "ee52ff09e2d6c2c6a88e5f260a52e5239671bc74182aa0978e2402648666295c",
  "news": [
-  "New players are welcomed with pictures of the four things everything is made of.",
-  "E shows what you have right next to what you can build from it, sorted and with prices.",
-  "The first steps have an arrow to follow, and B shows a see-through hut you can fill in.",
-  "The first time you meet an animal, a villager, the bell and more, a card says what you can do.",
-  "Swapping and cooking are one click away from what you have.",
-  "Once there's a new version, the game asks you to update before you play on."
+  "Clicks work the way they do in Minecraft: hold left to take something down, right click uses what's in your hand or what you look at",
+  "Animals: the same right click pets, brushes with the brush, feeds with a treat and names with the new name tag",
+  "A short right click on your companion says stay or come along, on your horse it lets you ride. Shift gets you off",
+  "Doors, the bell and the board open whatever you're holding, and Shift + right click places a block right at them",
+  "Ctrl runs",
+  "When you pick a tool, the screen says what it does"
  ]
 }
