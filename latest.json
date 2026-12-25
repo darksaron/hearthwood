@@ -1,11 +1,14 @@
 {
- "version": "1.0.0",
- "size": 49199769,
- "sha256": "6ee926c9a01cf6ab66a4655af8f3f44315f8a73df006feb409e618d8eeab73d5",
- "exe_size": 114381824,
- "exe_sha256": "0a0d4d4d6a1927ebf7527176b5ba1eef7c680cc685485c551dfab1b318ab3da6",
+ "version": "1.2.0",
+ "size": 49208015,
+ "sha256": "0283625be15ba13d34496eb09524e41bf5e10aa088cf6da2e7d87d06d802acfc",
+ "exe_size": 114390192,
+ "exe_sha256": "32b993eec37f2fba68b4e2169aed08ea8f4a4ae99d54482c80f0ba934c7987e4",
  "news": [
-  "The game now updates itself. This was the last zip you need.",
-  "If your two PCs have different versions, the game tells you which one needs the update."
+  "First steps: a card at the top right shows how to gather, make blocks, bring in villagers and grow a village. K puts it away or brings it back.",
+  "Help (H) now starts with the first questions, and the game explains that a settlement is what your own village grows into.",
+  "Hold the button to take a block down, so nothing breaks by a slip of the finger.",
+  "Trees topple over when you cut them, and the stump stays so they grow back.",
+  "The ferry bell and the project board can't be broken any more. If yours is gone, it's back when you load your island."
  ]
 }
