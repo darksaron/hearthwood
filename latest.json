@@ -1,12 +1,12 @@
 {
- "version": "1.9.2",
- "size": 72276831,
- "sha256": "c0328fc422cc8bf24b4c0970050d412245f766aec7ad7239dac36b86488996e0",
- "exe_size": 138466992,
- "exe_sha256": "830823fa19209b5aab4649ff5a5d0de1f98f09ae989f486689b3585c56b6869c",
+ "version": "1.9.3",
+ "size": 73236656,
+ "sha256": "e1bc2f2a36b80765ce4d541f1fbd938bc1c14392c521c6183a50c0be97be8c3c",
+ "exe_size": 139853744,
+ "exe_sha256": "b3708a83634e5b773338312284d42762db0ed6d1054df5dcf180316a4e07e6ef",
  "news": [
-  "Six new melodies: Hillside Ramble, Orchard Swing, Paper Boats, Firefly Lullaby, Window Glow and Open Water",
-  "A harp now plays on from each tune into the next in the same beat, so you shouldn't notice where one ends and another begins",
-  "At nightfall and in the morning the music changes its pace little by little"
+  "Every region has an instrument of its own now, which slowly joins the music while you're there: a koto in the Blossom Grove, a celesta in the Snowy Pines, steel drums on Coral Isle and more",
+  "Under water the music sounds soft and far away, and it clears when you come up",
+  "Cleaner sound in all tunes, above all at night"
  ]
 }
