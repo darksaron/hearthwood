@@ -1,12 +1,12 @@
 {
- "version": "1.9.1",
- "size": 64426712,
- "sha256": "a989d2249166198c4c3b51a649d5afb25f85d8035b3f5fbc14c630c3b34ba92b",
- "exe_size": 130217088,
- "exe_sha256": "e51b7c502ed10244dc9a980bc79dc58d688a9114e4058095026854952e5b51db",
+ "version": "1.9.2",
+ "size": 72276831,
+ "sha256": "c0328fc422cc8bf24b4c0970050d412245f766aec7ad7239dac36b86488996e0",
+ "exe_size": 138466992,
+ "exe_sha256": "830823fa19209b5aab4649ff5a5d0de1f98f09ae989f486689b3585c56b6869c",
  "news": [
-  "The music flows now: each tune melts softly into the next, instead of stopping and starting over",
-  "Every melody has a second arrangement with other instruments, so you hear the same thing much less often",
-  "Just walking past a festival no longer changes the music"
+  "Six new melodies: Hillside Ramble, Orchard Swing, Paper Boats, Firefly Lullaby, Window Glow and Open Water",
+  "A harp now plays on from each tune into the next in the same beat, so you shouldn't notice where one ends and another begins",
+  "At nightfall and in the morning the music changes its pace little by little"
  ]
 }
