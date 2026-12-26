@@ -1,13 +1,13 @@
 {
- "version": "1.8.0",
- "size": 49572841,
- "sha256": "b7cfa558a8c5bc832d43e45dbbc8d1b49404c7816c0d90091d2a4ab6860f6eb6",
- "exe_size": 114773936,
- "exe_sha256": "3a541abcab155d95e3e471811ea1cc1b80c7daf31df0bb9a7e0d20d3a83e5044",
+ "version": "1.9.0",
+ "size": 49579054,
+ "sha256": "9b3cce4f1d439dd1b52a4e40dc7c3c8607bd0076c2173bba6596f303a9ccbed0",
+ "exe_size": 114780304,
+ "exe_sha256": "f93161f7d7e016b3f6c6e0ceaf31c83577f09ae26eef79c55e9b4d4df76051f8",
  "news": [
-  "The island has a secret: the ruins, the watchtower, the arches, the grotto and the temple belong to one old story, and you can find out how it ends",
-  "It starts with a story stone near the place where you arrive. Older islands have it too",
-  "Solve it in any order and at your own pace, alone or together. The stones have hints if you're stuck",
-  "New blocks and a lamp that shows the way, left behind by the old places"
+  "When you use up the last block of a kind, its place in the bar is empty now, instead of showing a 0",
+  "What you pick up goes into a free place in the bar, and a used-up block comes back to its place once you have the material again",
+  "On the E screen, point at a block and press 1 to 9 to put it in that place. Click or drag things in the bar to move them, and Shift + click takes them out",
+  "The lists of what you have only show what's really there"
  ]
 }
