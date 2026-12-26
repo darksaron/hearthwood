@@ -1,12 +1,14 @@
 {
- "version": "1.9.3",
- "size": 73236656,
- "sha256": "e1bc2f2a36b80765ce4d541f1fbd938bc1c14392c521c6183a50c0be97be8c3c",
- "exe_size": 139853744,
- "exe_sha256": "b3708a83634e5b773338312284d42762db0ed6d1054df5dcf180316a4e07e6ef",
+ "version": "1.10.0",
+ "size": 73260668,
+ "sha256": "fb9086a4a39f7cceea458bb37051cb174215c3ed3b98bb4df6ad03a8b87e4c3c",
+ "exe_size": 139877888,
+ "exe_sha256": "bcd0f7fa7cf44e8c60235dc58c56c1b1e5ba99dd0c1e17c697a9e0d83caaeba4",
  "news": [
-  "Every region has an instrument of its own now, which slowly joins the music while you're there: a koto in the Blossom Grove, a celesta in the Snowy Pines, steel drums on Coral Isle and more",
-  "Under water the music sounds soft and far away, and it clears when you come up",
-  "Cleaner sound in all tunes, above all at night"
+  "What to do is now said plainly: villagers, old stones and first steps each have a box that says what to do, where, and how much is done",
+  "A yellow arrow leads to the one thing you're following, and the map shows it too. L shows something else, K puts it away",
+  "The journal (J) lists everything there is to do, each with a button that shows the way",
+  "At the old places every click now tells you how far along you are or what isn't right yet, and which signs are still missing",
+  "Each part of a villager's story begins with what happened last time"
  ]
 }
